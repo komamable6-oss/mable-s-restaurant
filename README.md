@@ -2,7 +2,7 @@
 # Personal Website Project
 NAME: Mable Koma
 SIN: 2502105534
-Git Repository:
+Git Repository:https://github.com/komamable6-oss/mable-s-restaurant
 ## Question 2: HTML Elements
 
 ### 1. Challenging Elements
